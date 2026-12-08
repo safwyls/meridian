@@ -12,7 +12,15 @@ Meridian is organised around devices, not entities. Each device becomes one card
 |---|---|
 | ![A room page](docs/screenshots/room.png) Room page | ![Climate dashboard](docs/screenshots/climate.png) Climate dashboard |
 | ![Entity details](docs/screenshots/details.png) Details sheet with controls and history | ![Idle screen](docs/screenshots/idle.png) Idle screen for wall tablets |
-| ![Light theme on a tablet](docs/screenshots/home-light-tablet.png) Light theme at wall-tablet size | <img src="docs/screenshots/mobile.png" alt="Phone layout" width="240"> <img src="docs/screenshots/mobile-room.png" alt="Phone layout, room page" width="240"> Phone layout |
+| ![Light theme on a desktop](docs/screenshots/home-light.png) Light theme on a desktop | ![Light theme on a tablet](docs/screenshots/home-light-tablet.png) Light theme at wall-tablet size |
+
+<p align="center">
+  <img src="docs/screenshots/mobile.png" alt="Phone layout, Home in the dark theme" width="300">
+  &nbsp;&nbsp;&nbsp;
+  <img src="docs/screenshots/mobile-room.png" alt="Phone layout, a room page in the light theme" width="300">
+  <br>
+  Phone layout
+</p>
 
 All screenshots use the built-in demo data. You can try it yourself without a Home Assistant instance: build the app and open `index.html?demo`.
 
