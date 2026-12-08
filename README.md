@@ -12,7 +12,7 @@ Meridian is organised around devices, not entities. Each device becomes one card
 |---|---|
 | ![A room page](docs/screenshots/room.png) Room page | ![Climate dashboard](docs/screenshots/climate.png) Climate dashboard |
 | ![Entity details](docs/screenshots/details.png) Details sheet with controls and history | ![Idle screen](docs/screenshots/idle.png) Idle screen for wall tablets |
-| ![Light theme on a desktop](docs/screenshots/home-light.png) Light theme on a desktop | ![Light theme on a tablet](docs/screenshots/home-light-tablet.png) Light theme at wall-tablet size |
+| ![Light theme on a desktop](docs/screenshots/home-light.png) Light theme on a desktop | ![Lights dashboard in the light theme](docs/screenshots/lights-light.png) Lights dashboard, light theme |
 
 <p align="center">
   <img src="docs/screenshots/mobile.png" alt="Phone layout, Home in the dark theme" width="300">
