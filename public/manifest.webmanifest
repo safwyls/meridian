@@ -1,0 +1,23 @@
+{
+  "name": "Meridian",
+  "short_name": "Meridian",
+  "description": "Controls for your Home Assistant home",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#131822",
+  "theme_color": "#131822",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Rooms", "url": "./index.html#/rooms", "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }] },
+    { "name": "Routines", "url": "./index.html#/automations", "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }] },
+    { "name": "Everything", "url": "./index.html#/all", "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }] }
+  ]
+}
